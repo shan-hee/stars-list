@@ -1,9 +1,11 @@
 # 我的GitHub Stars
 
-*最后更新于: 2026-12-06 05:59:28*
+*最后更新于: 2026-12-07 06:28:24*
 
 | 项目名 | About |
 | ------ | ----- |
+| [gotenberg/gotenberg](https://github.com/gotenberg/gotenberg) | A developer-friendly API for converting many document formats into PDF files, and more! |
+| [xberg-io/xberg](https://github.com/xberg-io/xberg) | The fast, precise document-intelligence engine for every language: text, tables and metadata from 100+ formats, with OCR, transcription and code intelligence. |
 | [lxf746/any-auto-register](https://github.com/lxf746/any-auto-register) | Auto-register & manage accounts for ChatGPT, Cursor, Kiro, Grok, Windsurf, Trae & 13+ AI platforms · Protocol/browser dual-mode · Plugin-based · One-click Mac/Windows desktop app |
 | [dofastted/vm2api](https://github.com/dofastted/vm2api) | vm2api 使用虚拟机完全拟真方案的订阅转api |
 | [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) | Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily. |
@@ -31,7 +33,7 @@
 | [imskyleen/animate-ui](https://github.com/imskyleen/animate-ui) | Fully animated, open-source component distribution built with React, TypeScript, Tailwind CSS, Motion, and Shadcn CLI. Browse a list of components you can install, modify, and use in your projects. |
 | [motiondivision/motion](https://github.com/motiondivision/motion) | A modern animation library for React and JavaScript |
 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | DeepSeek Harness: Everything is a Plugin. |
-| [Rain-kl/OpenFlare](https://github.com/Rain-kl/OpenFlare) | Distributed Reverse Proxy, Edge Security Gateway, and SmartDNS |
+| [Rain-kl/OpenFlare](https://github.com/Rain-kl/OpenFlare) | Lightweight, Secure, High-Performance. Build Your Own Self-Hosted CDN. |
 | [basketikun/chatgpt2api](https://github.com/basketikun/chatgpt2api) | ChatGPT 官网接口纯协议逆向实现，Go 语言编写，高并发、低内存、高性能。指纹级请求还原，支持 GPT-Image-2.6 生图/改图、GIF 动图、文本模型与语音合成/转写，兼容 OpenAI 接口协议，在线批量生图，号池管理，支持导入 CPA、sub2api 号池，可接入 Cherry Studio、New API 等软件 |
 | [NeteaseCloudMusicApiEnhanced/api-enhanced](https://github.com/NeteaseCloudMusicApiEnhanced/api-enhanced) | 🔍  网易云音乐 Node.js  API Services (Half Refactor & Enhanced) 全网最全的网易云音乐API接口 |
 | [img2threejs/img2threejs](https://github.com/img2threejs/img2threejs) | Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js model. Token-efficient image-to-3D. |
@@ -141,7 +143,7 @@
 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. |
 | [dempfi/ayu](https://github.com/dempfi/ayu) | 🎨🖌 Modern, bright color theme for Sublime Text |
 | [linux-do/cdk](https://github.com/linux-do/cdk) | LINUX DO CD key |
-| [dreamhunter2333/cloudflare_temp_email](https://github.com/dreamhunter2333/cloudflare_temp_email) | CloudFlare free temp domain email 免费收发 临时域名邮箱 支持附件 IMAP SMTP TelegramBot |
+| [dreamhunter2333/cloudflare_temp_email](https://github.com/dreamhunter2333/cloudflare_temp_email) | Self-host temporary email on your own domain with Cloudflare Workers. Send and receive mail with attachments and use SMTP, IMAP, or Telegram. \| 基于 Cloudflare Workers 自建域名临时邮箱，支持收发邮件、附件、SMTP、IMAP 和 Telegram。 |
 | [liujuntao123/smart-mermaid](https://github.com/liujuntao123/smart-mermaid) | 一款基于 AI 技术的 Web 应用程序，可将文本内容智能转换为 Mermaid 格式的代码，并将其渲染成可视化图表。 |
 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | A collective list of free APIs |
 | [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) | Production-ready fullstack but simple mail server running inside a container. |
