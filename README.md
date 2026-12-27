@@ -1,11 +1,15 @@
 # 我的GitHub Stars
 
-*最后更新于: 2026-12-25 04:48:41*
+*最后更新于: 2026-12-27 04:32:11*
 
 | 项目名 | About |
 | ------ | ----- |
+| [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) | Clone any website with one command using AI coding agents |
+| [elder-plinius/CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S) | LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK, PERPLEXITY, CURSOR, LOVABLE, REPLIT, AND MORE! - AI SYSTEMS TRANSPARENCY FOR ALL! 👐 |
+| [boyang-hu/website-rebuild-skill](https://github.com/boyang-hu/website-rebuild-skill) | 复刻网站的 Agent Skill：抓只读镜像、从压缩代码逐行还原、自动比对验收。An agent skill that mirrors a website, rebuilds it from the minified code, and verifies the result with automated diffs. |
+| [jnsahaj/tweakcn](https://github.com/jnsahaj/tweakcn) | A visual no-code theme editor for shadcn/ui components |
 | [zyycn/codex-proxy-rs](https://github.com/zyycn/codex-proxy-rs) | 基于 Rust 的低风控、高性能、自托管多账号透明代理网关 |
-| [gotenberg/gotenberg](https://github.com/gotenberg/gotenberg) | A developer-friendly API for converting many document formats into PDF files, and more! |
+| [gotenberg/gotenberg](https://github.com/gotenberg/gotenberg) | A Docker-based API for PDF: convert documents, HTML and web pages, then merge, sign and archive. |
 | [xberg-io/xberg](https://github.com/xberg-io/xberg) | The fast, precise document-intelligence engine for every language: text, tables and metadata from 100+ formats, with OCR, transcription and code intelligence. |
 | [lxf746/any-auto-register](https://github.com/lxf746/any-auto-register) | Auto-register & manage accounts for ChatGPT, Cursor, Kiro, Grok, Windsurf, Trae & 13+ AI platforms · Protocol/browser dual-mode · Plugin-based · One-click Mac/Windows desktop app |
 | [dofastted/vm2api](https://github.com/dofastted/vm2api) | vm2api 使用虚拟机完全拟真方案的订阅转api |
