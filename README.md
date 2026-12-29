@@ -1,9 +1,10 @@
 # 我的GitHub Stars
 
-*最后更新于: 2026-12-28 04:56:40*
+*最后更新于: 2026-12-29 06:02:29*
 
 | 项目名 | About |
 | ------ | ----- |
+| [meowsora/bloub](https://github.com/meowsora/bloub) | Bloub provides animated avatars for AI agents. Give each agent a distinct look and show when it’s listening, thinking, or speaking. |
 | [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) | Clone any website with one command using AI coding agents |
 | [elder-plinius/CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S) | LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK, PERPLEXITY, CURSOR, LOVABLE, REPLIT, AND MORE! - AI SYSTEMS TRANSPARENCY FOR ALL! 👐 |
 | [boyang-hu/website-rebuild-skill](https://github.com/boyang-hu/website-rebuild-skill) | 复刻网站的 Agent Skill：抓只读镜像、从压缩代码逐行还原、自动比对验收。An agent skill that mirrors a website, rebuilds it from the minified code, and verifies the result with automated diffs. |
@@ -74,7 +75,7 @@
 | [MemPalace/mempalace](https://github.com/MemPalace/mempalace) | The best-benchmarked open-source AI memory system. And it's free. |
 | [vadimdemedes/ink](https://github.com/vadimdemedes/ink) | 🌈 React for interactive command-line apps |
 | [chenglou/pretext](https://github.com/chenglou/pretext) | Fast, accurate & comprehensive text measurement & layout |
-| [arhamkhnz/next-shadcn-admin-dashboard](https://github.com/arhamkhnz/next-shadcn-admin-dashboard) | Modern Admin Dashboard Template built with Shadcn UI and Next.js 16 |
+| [arhamkhnz/next-shadcn-admin-dashboard](https://github.com/arhamkhnz/next-shadcn-admin-dashboard) | A free, open-source admin dashboard template built with Next.js, shadcn/ui, Radix UI, Tailwind CSS, and TypeScript. Customizable themes, fonts, and layouts. |
 | [Kiranism/next-shadcn-dashboard-starter](https://github.com/Kiranism/next-shadcn-dashboard-starter) | Free, open source, AI-first admin dashboard template built with Next.js 16, shadcn/ui, Tailwind CSS, and TypeScript. Production-ready tables, forms, auth, and billing. MIT licensed. |
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. |
 | [AnxForever/stylekit](https://github.com/AnxForever/stylekit) | StyleKit（stylekit.top）— curated web & UI design styles with copy-ready AI prompts, design tokens and component recipes. Open-source, by AnxForever. |
