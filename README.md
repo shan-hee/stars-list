@@ -1,9 +1,11 @@
 # 我的GitHub Stars
 
-*最后更新于: 2026-12-29 06:02:29*
+*最后更新于: 2026-12-30 05:06:57*
 
 | 项目名 | About |
 | ------ | ----- |
+| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. |
+| [DEEIX-AI/Winc](https://github.com/DEEIX-AI/Winc) | winc is a desktop editor built with Rust and CPUI, our own UI toolkit. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once. |
 | [meowsora/bloub](https://github.com/meowsora/bloub) | Bloub provides animated avatars for AI agents. Give each agent a distinct look and show when it’s listening, thinking, or speaking. |
 | [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) | Clone any website with one command using AI coding agents |
 | [elder-plinius/CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S) | LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK, PERPLEXITY, CURSOR, LOVABLE, REPLIT, AND MORE! - AI SYSTEMS TRANSPARENCY FOR ALL! 👐 |
