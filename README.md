@@ -1,9 +1,11 @@
 # 我的GitHub Stars
 
-*最后更新于: 2026-12-30 05:06:57*
+*最后更新于: 2026-12-31 05:10:48*
 
 | 项目名 | About |
 | ------ | ----- |
+| [perfree/deskglaze](https://github.com/perfree/deskglaze) | DeskGlaze 琉璃桌面 · 为 Windows 10/11 添加可定制的 Dock 和顶栏，支持灵动岛、桌面小组件、主题和插件，可保留系统任务栏。 \| A customizable Dock and top bar for Windows 10/11, built with Rust and Win32. |
+| [Koimsurai/Arke](https://github.com/Koimsurai/Arke) | A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI. |
 | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. |
 | [DEEIX-AI/Winc](https://github.com/DEEIX-AI/Winc) | winc is a desktop editor built with Rust and CPUI, our own UI toolkit. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once. |
 | [meowsora/bloub](https://github.com/meowsora/bloub) | Bloub provides animated avatars for AI agents. Give each agent a distinct look and show when it’s listening, thinking, or speaking. |
@@ -23,11 +25,11 @@
 | [arnold117/iOS-NOIR](https://github.com/arnold117/iOS-NOIR) | No-jailbreak iOS privacy, entitlement, sandbox & telemetry forensic auditor (inspired by Verlintas/NOIR) |
 | [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | Hunt down social media accounts by username across social networks |
 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages |
-| [GUYI-AI/gugu](https://github.com/GUYI-AI/gugu) | Open-source platform for enterprise digital employees (开源企业级数字员工平台). Digital employees powered by Claude Code, Codex and other agents work on your own computers, together with your team in group chats. |
+| [GUYI-AI/gugu](https://github.com/GUYI-AI/gugu) | Open-source platform for enterprise AI employees (开源企业级数字员工平台). AI employees powered by Claude Code, Codex and other agents work on your own computers, together with your team in group chats. |
 | [aqualang89/shipnotes-components](https://github.com/aqualang89/shipnotes-components) | Free UI for your AI apps: particle orbs that listen, think and talk, jelly cards and more. Live demos, MIT. |
 | [morluto/rea](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools |
 | [fyne-io/fyne](https://github.com/fyne-io/fyne) | Cross platform GUI toolkit in Go inspired by Material Design |
-| [Jasa-Chi-Ray/chatgpt-mirror](https://github.com/Jasa-Chi-Ray/chatgpt-mirror) | 🪐 持续维护的 ChatGPT 镜像站项目，支持 Docker 一键部署、多用户数据隔离、跨账号对话迁移、第三方模型接入及可视化管理。Actively maintained, self-hosted ChatGPT mirror with multi-user isolation, conversation migration and third-party model support. |
+| [Jasa-Chi-Ray/chatgpt-mirror](https://github.com/Jasa-Chi-Ray/chatgpt-mirror) | 🪐 ChatGPT-Mirror 是一个持续维护的 ChatGPT 镜像站项目，支持 Docker 一键部署、多用户数据隔离、跨账号对话迁移、第三方模型接入及可视化管理。Actively maintained, self-hosted ChatGPT mirror with multi-user isolation, conversation migration and third-party model support. |
 | [basketikun/claude2api](https://github.com/basketikun/claude2api) |  Claude2API 是基于 Go + Docker 构建的 Claude.ai API 兼容网关、账号池与网页镜像服务，支持 OpenAI Chat Completions、Responses 和 Anthropic Messages 接口，可接   入 Claude Code、Codex CLI 等客户端，并提供账号轮询、流式输出、多轮对话、多模态图片、Thinking、Function Calling、Tool Use、API Key 鉴权、调用日志和后台管理。 |
 | [HanaokaYuzu/Gemini-API](https://github.com/HanaokaYuzu/Gemini-API) | ✨ Reverse-engineered Python API for Google Gemini web app |
 | [wang4386/CDT-Monitor](https://github.com/wang4386/CDT-Monitor) | CDT Monitor 是一个用于阿里云 CDT 流量监控、ECS 实例自动化控制和费用观察的轻量级单机控制台。HTTP 服务、定时调度器、并发 Worker、SQLite、API 和前端静态资源全部集成在一个 Go 进程中，适合通过 Docker 或独立二进制快速部署。 |
@@ -190,7 +192,7 @@
 | [xxnuo/MTranServer](https://github.com/xxnuo/MTranServer) | Ultra-fast, lightweight, self-hosted offline translation server supporting NMT & LLM architectures (tailored for Firefox NMT & Hy-MT3 models), driven by a blazing-fast C++ engine and native cross-platform, multi-hardware acceleration. 极速、低资源占用、私有部署离线翻译服务器，兼容机器翻译与大语言模型双架构（当前专属适配 Firefox 机器翻译与 Hy-MT3 模型），由超高速 C++ 引擎驱动，具备原生跨平台多硬件加速能力。 |
 | [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) | A fancy self-hosted monitoring tool |
 | [2dust/v2rayN](https://github.com/2dust/v2rayN) | A GUI client for Windows, Linux and macOS, support Xray and sing-box and others |
-| [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience |
+| [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience. DESKTOP devices only.  |
 | [chaos-zhu/easynode](https://github.com/chaos-zhu/easynode) | 一个多功能Linux服务器终端面板(webSSH&webSFTP&RDP)  |
 | [7Sageer/sublink-worker](https://github.com/7Sageer/sublink-worker) | One Worker, All Subscriptions |
 | [1234567Yang/cf-proxy-ex](https://github.com/1234567Yang/cf-proxy-ex) | Cloudflare超级代理，无服务器代理，Duckduckgo代理（可用AI聊天，包含GPT4o/Claude3），Github加速，支持解锁Libgen，在线代理。现已支持多平台部署。Cloudflare super proxy, setting up a free serverless proxy by using Cloudflare worker, support Duckduckgo / Libgen. Now you can deploy this project on different platforms. |
